@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS</title>
+</head>
+<body>
+   <style>
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+
+        .greeting-block {
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+
+        #inputName {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+
+        #buttonHello {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style> -->
+
+
+    <div class="container">
+        <div class="greeting-block">
+            <input type="text" id="inputName" placeholder="Введите ваше имя" />
+            <button id="buttonHello">Поздороваться</button>
+            <div id="divHidden"></div>
+        </div>
+    </div>
+
+    <script>
+        const inputName = document.getElementById('inputName');
+        const buttonHello = document.getElementById('buttonHello');
+        const divHidden = document.getElementById('divHidden');
+
+
+        buttonHello.addEventListener('click', () =>{
+            const name = inputName.value.trim(); /* trim он убирает лишние пробелы */
+            divHidden.textContent = `Привет, ${name}!`;
+        })
+    </script>
+
+
+
+
+    <!-- Запускаем JS прямо в HTML файле -->
+     <script>console.log('На сайте работает JS')</script>
+
+
+        <!-- Подключаем JS в самом низу прямо в HTML файле -->
+        <!--  <script src="/js/first.js"></script> -->
+        <!-- <script src="/js/variable.js"></script> -->
+         <!-- <script src="/js/myCondition.js"></script> -->
+      <!--     <script src="/js/myLoops.js"></script> -->
+
+</body>
+</html>

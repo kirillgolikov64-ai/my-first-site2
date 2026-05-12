@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <p>Результат сложения чисел равен: <b id="result">23</b></p>
+    <p>Результат сложения чисел равен:
+        <b>
+            <script>
+                let num1 = Number(prompt(' Введите первое число'))
+                let num2 = Number(prompt('Введите второй число'))
+                let result = num1 + num2
+
+                document.getElementById('result').innerHTML = result
+
+                document.write(result)
+            </script>
+        </b>
+    </p>
+
+
+
+</body>
+
+</html>

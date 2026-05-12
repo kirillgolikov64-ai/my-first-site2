@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест по JS</title>
+</head>
+
+<style>
+    body {
+        background-color: black;
+        color: white;
+    }
+</style>
+
+<body>
+    <h1 id="first-h1">Lorem ipsum dolor sit amet.</h1>
+    <p id="first-p">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, iusto.</p>
+
+
+
+    <p class="some">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p class="some">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p class="some">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p class="some">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p class="some">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <h2 id="first-h2"></h2>
+    <h2 id="second-h2"></h2>
+
+    <h2>Результат сложения двух числ равен: <span id="div-result"></span></h2>
+    <button id="myButton">Посчитать</button>
+
+
+    <p id="secondP">Нажми</p>
+
+
+
+
+    <!--     <script>
+        // Две переменные с числами
+        let num1 = 10
+        let num2 = 5
+
+        // Находим кнопку по ID
+        let button = document.querySelector('#myButton')
+
+        // Когда кнопку нажимают
+        button.addEventListener('click', function () {
+            // Считаем сумму
+            let result = num1 + num2
+
+            // Создаём новый div
+            // createElement - создаёт элементы в HTLM
+            let newDiv = document.createElement('div')
+
+            // Пишем в созданный div результат
+            newDiv.textContent = 'Результат: ' + num1 + ' + ' + num2 + ' = ' + result
+
+            // Добавляем div на страницу
+            document.body.appendChild(newDiv)
+        })
+    </script> -->
+
+
+
+
+
+
+    <!-- Первый длинный вариант перекраски H1 при клике -->
+    <script>
+
+        let firstH1 = document.getElementById('first-h1')
+
+        function changeColor() {
+            firstH1.style.color = "yellow"
+        }
+
+        firstH1.addEventListener('click', changeColor)
+    </script>
+
+    <!-- Второй короткий вариант перекраски P при клике -->
+    <script>
+
+        let firstP = document.getElementById('first-p')
+
+        firstP.addEventListener('click', () => {
+            firstP.style.color = "yellow"
+        })
+    </script>
+
+
+    <!-- document.querySelector('.button-second').style.color = 'white' -->
+
+    <script>
+        let paragraphs = document.querySelectorAll('.some')
+        console.log(paragraphs)
+
+        // Меняем стили для всех этих элементов
+        paragraphs.forEach(elemetn => {
+            elemetn.style.color = "red"
+        })
+
+
+
+        //Более короткая запись
+        document.querySelectorAll('.some').forEach(e => {
+            e.style.color = 'blue'
+        })
+
+
+    </script>
+
+    <!-- Вставка текста в HTML через JS -->
+    <script>
+        document.getElementById('first-h2').textContent = 'Lorem ipsum dolor sit amet.'
+        document.getElementById('second-h2').innerHTML = '<i style="background-color: orange; padding: 10px;">Lorem ipsum dolor sit amet.</i>'
+
+        let a = 10
+        let b = 5
+        let sum = a + b
+
+        document.getElementById('myButton').addEventListener('click', () => {
+            document.getElementById('div-result').innerHTML = `<i style="color: green">${sum}</i>`
+        })
+    </script>
+
+    <!-- document.write устаревший вариант, работает, но лучше не использовать т.к устарел -->
+    <h2>
+        <script>document.write('Этот текст вставляется прямо в HTML')</script>
+    </h2>
+
+
+
+    <script>
+        let secondP = document.getElementById('secondP')
+
+        secondP.addEventListener('click', () => {
+            secondP.style.color = "yellow"
+        })
+    </script>
+
+
+
+</body>
+
+</html>

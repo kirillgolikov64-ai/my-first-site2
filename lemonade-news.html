@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+
+   <style>
+
+    img {
+        display: flex;
+        width: 500px;
+
+    }
+
+    .btn-primary {margin: 0 5px;}
+
+    .accordion {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .hero {
+        display: flex;
+    }
+
+    .card-lemonade {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 3fr));
+        gap: 5px;
+    }
+
+    .g-3{
+        margin: 20px;
+        background-color: rgb(104, 103, 103);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Lemonade-news</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Переключатель навигации">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Главная</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Ссылка</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Выпадающий список
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Действие</a></li>
+            <li><a class="dropdown-item" href="#">Другое действие</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Что-то еще здесь</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled">Отключенная</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Поиск" aria-label="Поиск">
+        <button class="btn btn-outline-success" type="submit">Поиск</button>
+        <button class="btn btn-primary">Отправить</button>
+      </form>
+    </div>
+  </div>
+   
+</nav>
+
+
+
+
+
+
+<div class="hero">
+    <img src="/img/ardi-evans-BmrYN5A1-PQ-unsplash.jpg" class="img-fluid" alt="">
+
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Как узнать о новых вкусах лимонада?
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Вы можете подписаться на нашу рассылку или следить за новостями на нашем сайте и в социальных сетях, где мы регулярно обновляем информацию о новинках и акциях
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Как часто обновляются вкусы лимонада?
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Мы стараемся обновлять линейку вкусов каждый сезон, а также проводить специальные акции и выпуски ограниченных серий в течение года
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Есть ли возможность попробовать вкус перед покупкой?
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Да, в некоторых магазинах у нас есть дегустационные стенды. Также мы проводим акции, где предлагается попробовать новые вкусы прямо на месте
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+
+<div class="card-lemonade">
+
+    <div class="card" style="width: 18rem;">
+  <img src="/img/francesca-hotchin-p5EiqkBYIEE-unsplash.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Эксклюзивный лимонадный сет</h5>
+    <p class="card-text">Эксклюзивный доступ к новинкам лимонадов и специальные предложения для VIP-клиентов. Почувствуй этот вкус.</p>
+    <a href="#" class="btn btn-primary stretched-link">Перейти</a>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;">
+  <img src="/img/istockphoto-1077957984-2048x2048.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Эксклюзивные предложения</h5>
+    <p class="card-text">Эксклюзивные предложения: дегустации новинок лимонадов. Приди и попробуй новинку лучших сетов.</p>
+    <a href="#" class="btn btn-primary stretched-link">Перейти</a>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;">
+  <img src="/img/corina-rainer-Eyj0nr6DBNw-unsplash.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Комплексный вкус успеха</h5>
+    <p class="card-text">Мы предлагаем не просто напитки, а целую культуру лимонадов — от полезных рецептов до эксклюзивных скидок и акций.</p>
+    <a href="#" class="btn btn-primary stretched-link">Перейти</a>
+  </div>
+</div>
+</div>
+
+
+<form class="row g-3">
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Эл. адрес</label>
+    <input type="email" class="form-control" id="inputEmail4">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Пароль</label>
+    <input type="password" class="form-control" id="inputPassword4">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Адрес</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="Проспект Ленина">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress2" class="form-label">Адрес 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Квартира">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">Город</label>
+    <input type="text" class="form-control" id="inputCity" placeholder="Брянск">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">Область</label>
+    <select id="inputState" class="form-select">
+      <option selected>Выберите...</option>
+      <option>...</option>
+    </select>
+  </div>
+  <div class="col-md-2">
+    <label for="inputZip" class="form-label">Индекс</label>
+    <input type="text" class="form-control" id="inputZip">
+  </div>
+  <div class="col-12">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Проверить меня
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button type="submit" class="btn btn-primary">Войти в систему</button>
+  </div>
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: rgb(41, 41, 41); color: white;">
+    <h2 id="result"></h2>
+    <h2 id="result2"></h2>
+
+    <!-- document.write устаревший вариант -->
+   <!--  <h2><script>document.write('Этот текст вставится прямо в HTML')</script></h2> -->
+    <script>
+     /*    
+        let a = 5
+        let b = 10
+        let sum = a + b */
+
+        //textContent - для вставки только текста
+       /*  document.getElementById('result').textContent = 'Результат: ' + sum */
+    </script>
+
+    <script>   
+        
+    /*     let c = 500
+        let d = 10
+        let itog = c + d */
+
+        // InnerHtml - для вставки текста и доп. тегов
+       /*  document.getElementById('result2').innerHTML = 'Результат: <b style = "color: green;">' + itog + '</b>' */
+
+    </script>
+
+
+<!-- 
+    <h2 id="result3"></h2>
+    <script>
+
+       let a = Number(prompt('Введите первое число: '))
+       let b = Number(prompt('Введите второе число: '))
+       let itog = a + b
+
+       document.getElementById('result3').innerHTML = 'Результат: <b style = "color: green;">' + itog + '</b>' 
+
+
+    </script> -->
+
+ 
+
+  
+    <!-- Вставка итога в родителя -->
+    <p> Результат прямо в этом теге
+        <b>
+            <script>
+                let a = Number(prompt('Введите первое число: '))
+                let b = Number(prompt('Введите второе число: '))
+                /* currentScript - без него не будет работать потому что он не понимает где он находиться */
+                document.currentScript.parentElement.textContent = a + b
+            </script>
+        </b>
+    </p>
+
+
+
+</body>
+</html>

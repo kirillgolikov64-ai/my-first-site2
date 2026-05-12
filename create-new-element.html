@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание новых элементов</title>
+     <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        .new-class-two {
+            font-size: 32px;
+            text-align: right;
+            color: green;
+        }
+        .placeholder-red::placeholder {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Создание новых элементов</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum ab animi voluptate dignissimos ducimus esse molestiae soluta nihil, molestias minima!</p>
+
+
+    <ul id="main-ul">
+        <li>Пункт</li>
+    </ul>
+
+    <!-- Создание элементоа -->
+    <script>
+        let parent = document.body
+        let element = document.createElement('p')
+
+        element.textContent = ''
+        parent.append(element)// Добавить в конце элемента
+    </script>
+
+
+
+
+    <h2>Вставка готового кода</h2>
+    <ul id="second-main-ul">
+        <li>Пункт</li>
+    </ul>
+
+    <!-- Вставка кода в элементы -->
+    <script>
+        let secondMainUl = document.getElementById('second-main-ul')
+
+        let myElement = '<input type="text" id="my-input" placeholder="Фамилия">'
+
+        //Вставляем кусок готового кода в конец элемента
+        secondMainUl.insertAdjacentHTML('beforebegin', '<li style="color: green;">Перед (до) родителем</li> ')
+        secondMainUl.insertAdjacentHTML('afterbegin', '<li style="color: blue;">Вставка в начало</li> ')
+        secondMainUl.insertAdjacentHTML('beforeend', '<li style="color: yellow;">Новый пункт списка, созданный через insertAdjacentHTML</li> ')
+        secondMainUl.insertAdjacentHTML('beforeend', myElement)
+        secondMainUl.insertAdjacentHTML('afterend', '<li style="color: red;">Вставка после родителя </li> ')
+        
+        let inputElement = document.getElementById('my-input') // Находим элемент input
+        inputElement.remove() // Удаляем элемент
+
+    </script>
+</body>
+</html>

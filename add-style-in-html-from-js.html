@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        .new-class-two {
+            font-size: 32px;
+            text-align: right;
+            color: green;
+        }
+        .placeholder-red::placeholder {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="simple-text">Обычный текст</p>
+
+
+
+    <!-- Есть input и кнопка.
+При клике на кнопку:
+если у input есть placeholder — заменить его текст
+если нет — добавить новый
+вывести результат проверки в консоль
+
+Изменить placeholder -->
+
+
+
+
+
+    <!--     <input type="text" placeholder="Напишите текст" value="Текст в Input"> -->
+
+    <input type="text"  >
+    <button>Нажми</button>
+
+    <!-- Изменение стилей и классов в тегах -->
+    <script>
+        const simpleText = document.getElementById('simple-text')
+
+        simpleText.style.color = 'orange'
+        simpleText.style.fontSize = '32px'
+        simpleText.style.padding = '20px'
+
+        simpleText.addEventListener('click', () => {
+            simpleText.removeAttribute('style') // Убираем все стили, добавленные через JS
+            simpleText.classList.add('new-class-two') // Добовляем новый класс из CSS
+        })
+
+        /* Функции для работы с классами */
+        simpleText.classList.add('new-class-two') // Добавить класс (не добавляет дубликаты)
+        simpleText.classList.toggle('new-class-two') // Переключить класс (добавить если нет, удалить если есть)
+        simpleText.classList.contains('new-class-two') // Проверить наличие класса (возвращает true/false)
+        simpleText.classList.replace('old-class', 'new-class')// Заменить один класс другим
+        simpleText.classList.remove('new-class-two') // Удалить класс (безопасно, даже если класса нет)
+
+    </script>
+
+    <!--  Изменение атрибутов в тегах -->
+    <!--  <script>
+        let input = document.querySelector('input[type="text"]')
+
+        input.placeholder = 'Новый текст в placeholder' // измменит текст placeholder на новый 
+        input.value = 'Новый текст в value' // изменит текст по новый (можно закон. и увидим placeholder)
+
+        console.log(input.value) //если нужно вывести в консоль
+        console.log(input.hasAttribute('data-toggle')) // Проверит есть ли у input атрибут data-togglе будет false
+        console.log(input.hasAttribute('placeholder'))// Тут выведет true
+
+        /* Условие для проверки есть ли у тега определённый атрибут */
+        if (input.hasAttribute('data-toggle')) {
+            console.log(' У input есть атрибут: data-toggle')
+        } else {
+            console.log(' У input нету атрибута: data-toggle')
+        }
+
+        /*  так же можно: */
+        const value = input.getAttribute('type')// Получить значение 
+        input.setAttribute('type', 'password') // Устанавить новое значение
+        input.removeAttribute('class') // Удалить атрибуд (это как раз делали в самом первом примере в этом уроке)
+      </script> -->
+
+
+    <script>
+         
+       
+        let input = document.querySelector('input[type="text"]')
+        let button = document.querySelector('button')
+
+        if (!input.hasAttribute('placeholder')) {
+            input.setAttribute('placeholder', 'Нет подсказки')
+            input.classList.add('placeholder-red')
+        }
+            
+        
+
+
+        button.addEventListener('click', () => {
+            // Проверка, есть ли у input атрибут placeholder
+            if (input.hasAttribute('placeholder')) {
+                // Если атрибут есть  обновляем его значение
+                input.setAttribute('placeholder', 'Обновлённый placeholder')
+                console.log('Placeholder обновлён: ', input.getAttribute('placeholder'))
+            } else {
+                // Если атрибута нет  добавляем его
+                input.setAttribute('placeholder', 'Новый placeholder')
+                console.log('Placeholder добавлен: ', input.getAttribute('placeholder'))
+            }
+        })
+    
+    </script>
+
+
+
+
+</body>
+
+</html>

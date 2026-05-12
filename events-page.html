@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <style>
+        
+    </style>
+
+
+
+    <a href="#" onclick="alert('Привет')">Нажми на меня</a>
+
+
+    <input id="elem" type="button" value="Нажми на меня">
+
+    <!-- Запуск функции при нажитии расширенный -->
+    <script>
+        // Обращаемся к кнопке по id
+        // Если эту строку не писать то тоже будет работать потому что id="elem" это как глобальная переменная
+      /*   let elem = document.getElementById('elem')
+
+        elem.onclick = function name() {
+            alert('Спасибо что нажали')
+        } */
+
+       document.getElementById('elem').addEventListener('click', () => {
+        alert('Спасибо что нажали')
+        })
+        
+    </script>
+
+
+    <!-- Работа с window -->
+    <script>
+        // Если мы где-то кликаем в любом месте страницы то в консоль выводитсь сообщение
+        window.onclick = function() {
+            console.log('Вы кликнули на экран')
+        }
+
+        // Изменение размера окна
+        window.onresize = function () {
+            console.log('Ширина или высота экрана изменилась')
+        }
+
+        // Событие загрузки страницы
+        window.onload = function () {
+            console.log('Страница полностью загрузилась')
+        }
+
+        // Прокрутка
+        window.onscroll = function () {
+            console.log('Пользователь скролит страницу')
+        }
+    </script>
+
+
+
+
+
+</body>
+</html>

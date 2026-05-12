@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планер</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(31, 30, 30);
+        }
+
+        .container {
+            width: 500px;
+            background-color: #FFFFFF;
+            border-radius: 30px;
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.05), 0 5px 10px rgba(0, 0, 0, 0.02);
+            padding: 30px 28px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 38px;
+            color: #1D1E22;
+            margin-bottom: 25px;
+        }
+
+        .add {
+            display: flex;
+            align-items: center;
+            background-color: #F8F9FC;
+            border-radius: 50px;
+            padding: 5px 5px 5px 22px;
+            margin-bottom: 30px;
+        }
+
+        .add span {
+            font-size: 15px;
+            color: #8E9AAC;
+            margin-right: 8px;
+        }
+
+        .add input {
+            border: none;
+            background: transparent;
+            padding: 12px 0;
+            font-size: 15px;
+            color: #1D1E22;
+        }
+
+
+        .add-btn {
+            background-color: #0cb823;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 12px 28px;
+            font-size: 15px;
+        }
+
+        .task-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .task-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #FFFFFF;
+            border-radius: 50px;
+            padding: 14px 20px 14px 24px;
+        }
+
+        .task-text {
+            font-size: 16px;
+            color: #1D1E22;
+        }
+
+        .delete-btn {
+            background-color: #d00f0f;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 18px;
+            font-size: 14px;
+            color: white;
+        }
+    </style>
+</head>
+<!-- <div class="task-item">
+                <span class="task-text">Выучить Vue</span>
+                <button class="delete-btn" >Delete</button>
+            </div> -->
+
+<body>
+    <div class="container">
+        <h1>Планер</h1>
+
+        <div class="add">
+            <input id="task-input" type="text" placeholder="Задача на день">
+            <button class="add-btn" id="button-add-task">Добавить</button>
+        </div>
+
+        <ul id="ul-task-list"></ul>
+    </div>
+
+    <script>
+        let buttonAddTask = document.getElementById('button-add-task')
+        const tasks = []
+
+        // Добавление задач по нажатию кнопки
+        buttonAddTask.addEventListener('click', () => {
+            const taskInput = document.getElementById('task-input')
+            const task = taskInput.value.trim()
+            if (task) {
+                tasks.push(task)
+                taskInput.value = ''
+                renderTasks()
+            }
+        })
+
+        // Отображение
+        function renderTasks() {
+            const UlTaskList = document.getElementById('ul-task-list')
+            let element = document.createElement('li')
+            UlTaskList.append(element)
+        }
+        // Проходим по всем задачам и создаем элементы
+        for (let i = 0; i < tasks.length; i++) {
+            let task = tasks[i];
+
+            // Создаем элемент списка
+            let li = document.createElement('li');
+            li.className = 'task-item';
+
+            // Создаем span с текстом задачи
+            let span = document.createElement('span');
+            span.className = 'task-text';
+            span.textContent = task;
+
+            // Создаем кнопку удаления
+            let deleteBtn = document.createElement('button');
+            deleteBtn.className = 'delete-btn';
+            deleteBtn.textContent = 'Delete';
+
+            // Добавляем обработчик для кнопки удаления
+            // Используем замыкание, чтобы запомнить индекс задачи
+            deleteBtn.onclick = function () {
+                // Удаляем задачу из массива
+                tasks.splice(i, 1);
+                // Перерисовываем список
+                renderTasks();
+            };
+
+            // Добавляем элементы в список
+            li.appendChild(span);
+            li.appendChild(deleteBtn);
+            ulTaskList.appendChild(li);
+        }
+        
+
+        // Функция для добавления новой задачи
+        function addTask() {
+            // Получаем текст из поля ввода
+            let taskText = taskInput.value;
+
+            // Удаляем пробелы в начале и в конце
+            taskText = taskText.trim();
+
+            // Проверяем, не пустая ли задача
+            if (taskText === '') {
+                alert('Введите задачу!');
+                return; 
+            }
+
+            // Добавляем задачу в массив
+            tasks.push(taskText);
+
+            // Очищаем поле ввода
+            taskInput.value = '';
+
+            // Обновляем список на странице
+            renderTasks();
+        }
+
+        // Добавляем обработчик для кнопки "Добавить"
+        buttonAddTask.onclick = addTask
+    </script>
+</body>
+
+</html>

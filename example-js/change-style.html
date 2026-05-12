@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="firstp" onclick="myFirstFuntion()">Обычный текст</p>
+    <script>
+       /*  let p = document.getElementById('firstp')
+        firstp.style.color = "white"
+        firstp.style.backgroundColor = "#3498db"
+        firstp.style.padding = "10px"
+        firstp.style.margin = "5px"
+        firstp.style.fontFamily = "Arial"
+ */
+        function myFirstFuntion() {
+    const myButton = document.querySelector('#firstp')
+    myButton.computedStyleMap.color = 'blue'
+
+    document.querySelector('#firstp').style.color = 'white'
+    document.querySelector('#firstp').style.backgroundColor = "#3498db"
+    document.querySelector('#firstp').style.padding = "10px"
+    document.querySelector('#firstp').style.margin = "5px"
+    document.querySelector('#firstp').style.fontFamily = "Arial"
+}
+
+    </script>
+</body>
+</html>

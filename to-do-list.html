@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планер</title>
+
+</head>
+
+<body>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #242424;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            text-align: center;
+        }
+
+
+        input[type="text"] {
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            background-color: #28a745;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+
+        button:hover {
+            background-color: #218838;
+        }
+
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+
+        li {
+            background: #f9f9f9;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+
+        li button {
+            background: tomato;
+            border: none;
+            padding: 5px 10px;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+
+        li button:hover {
+            background: #c82333;
+        }
+    </style>
+
+
+
+
+    <!-- HTML -->
+    <div class="container">
+        <h1>Список дел</h1>
+        <input type="text" id="input-task" placeholder="Напиши задачу...">
+        <button id="button-add-task">Добавить</button>
+        <ul id="ul-task-list"></ul>
+    </div>
+
+
+
+    <script>
+        let buttonAddTask = document.getElementById('button-add-task')
+        let tasks = [] // Массив с задачами
+
+
+
+
+        // Добавление задачи по нажатию на кнопку
+        buttonAddTask.addEventListener('click', () => {
+            const inpuTask = document.getElementById('input-task')
+            const task = inpuTask.value.trim() // value данные которые пользователь ввел в input, trim удал. проб.
+            if (task) {
+                tasks.push(task) // Довавляем в конец массива tasks то что пользователь ввел в task
+                inpuTask.value = '' // Очищаем input после ввода
+                renderTasks() // Обновляем интерфейс
+            }
+        })
+
+
+
+
+        // Отображение
+        function renderTasks() {
+            const ulTaskList = document.getElementById('ul-task-list')
+            ulTaskList.innerHTML = ''
+            
+            // forEach берёт все элемениы из массива и ...
+            tasks.forEach((task, index) => {
+                const li = document.createElement('li') // создаём тег li
+                li.textContent = task // наполнение в li будет из task который мы написали в input
+                ulTaskList.appendChild(li) // добавляем созданный li прямо в HTML в ul с id ulTaskList
+
+
+                const deleteButton = document.createElement('button') // создаём тег button
+                deleteButton.textContent = 'Удалить' // внутри тега button будет текст 'Удалить'
+                li.appendChild(deleteButton) // добавляем кнопку удаления в li в в последнюю строку (в конец)
+                deleteButton.onclick = () => deleteTask(index) // удаляем задачу по индексу элемента в массиве
+            })
+        }
+
+
+
+
+        // Удаление
+        function deleteTask(index) {
+            tasks.splice(index, 1)
+            renderTasks()
+        }
+
+
+    </script>
+</body>
+
+</html>

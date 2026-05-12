@@ -1,0 +1,721 @@
+/* Добавление шрифтов через гугл фонс */
+@import url('https://fonts.googleapis.com/css2?family=Comforter+Brush&family=Pacifico&family=Rubik+Moonrocks&display=swap');
+/* .my-fonts {
+  font-family: "Pacifico", cursive;
+  font-family: "Comforter Brush", cursive;
+  font-family: "Rubik Moonrocks", sans-serif;
+} */
+
+
+/* Звёздочка это стили для всех объектов */
+* {
+    margin: 0; /* отступы внешние */
+    padding: 0; /* отступы внутренние */
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 16px; /* размер шрифта в пикселях */
+    background-color: rgb(250, 250, 250); /* цвет заднего фона */
+    /* max-width: none; */
+   /*  overflow-x: hidden */
+    
+}
+
+h1 {
+    font-size: 3.5rem; /* во сколько раз размер шрифта больше основного */ /* font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; */
+    font-family: "Rubik Moonrocks", sans-serif; /* Стиль шрифта */
+    text-align: center; /* выравнивание текста по центру,справа,слева */
+    color: rgb(159, 197, 6); /* цвет шрифта */
+    text-decoration: underline; /* нижнее подчёркивание */
+    text-transform: uppercase; /* весь текст заглавными буквами */
+    letter-spacing: 5px; /* отступы между букв */
+    word-spacing: 30px; /* отступы между словами */
+    text-shadow: 5px 2px 6px rgba(0, 0, 0, 0.52); /* тени текста */
+}
+
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.btn {
+    padding: 10px 20px; /* 10px это отступы сверху и снизу, 20px это отступы слева и справа */
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px 0px 100px 2px; /* скругление по часовой стрелке сверху,справа,снизу,слева */
+}
+
+ol,
+ul {
+    list-style-position: inside;
+}
+
+img {
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* - - - - - - - -- - - Верх сайта  -- - - - - - - - - - -- - - - - */
+header{
+    width: 100%;
+}
+
+.header__inner {
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    box-sizing: border-box;
+    z-index: 1000;
+    background-color: #C9C9C9;
+}
+
+.header__inner img {
+    width: 50px;
+}
+
+nav ul {
+    display: flex;
+}
+
+.menu-item{
+    position: relative;
+}
+
+.menu-item:hover .sub-menu{
+    display: block;
+    background-color: #C9C9C9;
+}
+
+.sub-menu{
+    position: absolute;
+    display: none;
+    z-index: 1000;
+    padding: 10px;
+    left: -10px;
+}
+
+
+.menu-list-hidden{
+    display: none;
+}
+
+
+
+nav ul li {
+    list-style: none;
+    margin-right: 20px;
+}
+
+
+nav ul li a {
+    transition: 0.3s;
+}
+
+
+nav ul li a:hover{
+ color: blue;
+ transition: 0.3s;
+}
+
+/* 1399px и меньше */
+@media (max-width: 1399px) { .header__inner{ width: 100%;} }
+
+/* 575px и меньше */
+@media (max-width: 575px) {
+    .header__inner h1 { font-size: 1.5rem; }
+    
+    .header__inner img { display: none; }
+    
+    nav ul li { display: none; }
+    
+    .menu-list-hidden { display: block; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Главная картинка */
+.hero{
+    position: relative;
+    height: 70vh;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+
+.hero_description{
+    position: absolute;
+    width: 95%;
+    z-index: 2;
+}
+
+.hero_description p{
+    display: flex;
+    flex-direction: row-reverse;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-family: "Rubik Moonrocks", sans-serif;
+    font-size: 3rem;
+
+    
+}
+
+
+.hero img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.up {
+    display: flex;
+}
+
+.lemonade3 {
+    display: flex;
+    margin: 50px 0;
+    width: 100%;
+    margin-top: 0%;
+}
+
+.lemonade3 img {
+    width: 50%;
+}
+
+.lemonade3-text {
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    padding: 3rem;
+    font-size: 3rem;
+    font-family: "Rubik Moonrocks", sans-serif;
+}
+
+.lemonade3-text__ol-up li {
+    color: #07CE0E;
+}
+
+/* 1399px и меньше */
+@media (max-width: 1399px) {
+    .lemonade3 img {width: 100%;; }
+}
+
+
+/* 1199px и меньше */
+@media (max-width: 1199px) {
+    .lemonade3 { max-width: 1140px; }
+}
+
+
+/* 991px и меньше */
+@media (max-width: 991px) {
+    .lemonade3 { max-width: 960px; }
+}
+
+
+/* 767px и меньше */
+@media (max-width: 767px) {
+    .lemonade3 {
+        max-width: 720px; 
+        padding: 0 10px; 
+    }
+}
+
+
+/* 575px и меньше */
+@media (max-width: 575px) {
+    .lemonade3 img { width: 100%; }
+    
+    .lemonade3 {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .lemonade3-text {
+        margin: 0;
+        padding: 20px;
+        font-size: 2rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.lemonade4 {
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 50px 0;
+    width: 100%;
+    margin-top: 0%;
+}
+
+.lemonade4-text {
+    width: 50%;
+    font-size: 4rem;
+    font-family: "Rubik Moonrocks", sans-serif;
+}
+
+.lemonade4 img {
+    width: 50%;
+}
+
+
+@media (max-width: 575px) {
+    .lemonade4 img { width: 100%; }
+    
+    .lemonade4 { flex-direction: column; }
+
+    .lemonade4-text {font-size: 2rem;width: 100%;padding: 20px;}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Секция грид */
+
+.section-grid{
+    margin-bottom: 500px;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    /* grid-template-columns: repeat(4, 1fr); */
+    /* grid-template-rows: repeat(3, 1fr); */
+    margin: 0 5%;
+    gap: 5px;
+}
+
+.card-1{
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.card-2{
+    grid-column: span 1;
+    grid-row: span 2;
+}
+
+.card-3{
+    grid-column: span 1;
+    grid-row: span 2;
+}
+
+.card-4{
+    grid-column: span 2;
+    grid-row: span 1;
+}
+
+.grid-container__item{
+    padding: 20px;
+    background-color: green;
+}
+
+.grid-container__item__inner{
+    background-color: #bdb300;
+    padding: 20px;
+}
+
+
+.grid-container__item__top{
+    margin-bottom: 20px;
+}
+
+.grid-container__item__center{
+    margin: 20px 0;
+}
+
+.grid-container__item__center img{
+    width: 100%;
+}
+
+/* .grid-container__item__center p{
+
+} */
+
+
+.grid-container__item__bottom{ 
+    display: flex;
+    justify-content: center;
+}
+
+/* 575px и меньше */
+@media (max-width: 575px) {
+    .grid-container{
+        grid-template-columns: repeat(1, 1fr);
+        margin: 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.test-div {
+    width: 200px;
+    height: 50px;
+    margin: 20px;
+    border: 5px solid black;
+    /* 5рх толщина,сплошная линия, (бывает как тире ---dashed), цвет */
+    border-radius: 50px;
+}
+
+.lemonade {
+    display: flex;
+    margin: 50px 0;
+    width: 50%;
+    margin-top: 0%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --------- Страница форма для регистрации или входа -------- */
+
+.registation-page {
+    background-image: url(/img/green-glass.jpg);
+    background-size: cover; /* расстягиватся на всю ширину */
+    background-repeat: no-repeat; /* не дублируется */
+    background-position: center; /* позиция по центру */
+}
+
+
+.forma form {
+    /* width: 40%; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30%;
+    padding: 50px;
+    background-color: rgb(255, 255, 255, 0.055);
+    border-radius: 10px;
+    backdrop-filter: blur(30px);
+    box-shadow: 16px 16px 41px 11px rgba(0, 0, 0, 0.58);
+}
+
+.forma h2 {
+    color: white;
+    margin-bottom: 5%;
+}
+
+.forma input {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    border: 0;
+    box-sizing: border-box;
+}
+
+.forma label {
+    display: flex;
+    justify-content: start;
+    color: white;
+}
+
+
+.forma a {
+    border-radius: 5px; /* background-color: #1da80d; */
+}
+
+
+/* Линия */
+.forma hr {
+    width: 100%;
+    /* margin: 5% 0; */
+    margin-top: calc(5% - 5px);
+    margin-bottom: 5%;
+    background-color: #ffffff47;
+    height: 1px;
+    border: 0;
+
+}
+
+.google-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: rgba(240, 240, 255, 0.293);
+    border-radius: 15px;
+}
+
+.google-button img {
+    width: 32px;
+    margin-right: 30px;
+}

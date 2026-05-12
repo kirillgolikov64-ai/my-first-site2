@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header
+        style="height: 200px; background-color: bisque; display: flex; justify-content: center; align-items: center;">
+        <h1>Верх сайта, тут будет Меню</h1>
+    </header>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .grid-container__item {
+            padding: 20px;
+            background-color: green;
+        }
+
+        .card-1 {
+            grid-column: span 2;
+            grid-row: span 1;
+            background-color: yellow;
+        }
+        .card-2 {
+            grid-column: span 1;
+            grid-row: span 4;
+            background-color: rgb(52, 0, 101);
+        }
+        .card-3 {
+            grid-column: span 1;
+            grid-row: span 3;
+        }
+        .card-4 {
+            grid-column: span 1;
+            grid-row: span 3;
+        }
+
+        .card-5 {
+            grid-column: span 1;
+            grid-row: span 3;
+            background-color: orange;
+        }
+
+        .card-6 {
+            grid-column: span 2;
+            grid-row: span 1;
+            background-color: blue;
+        }
+
+        .card-7 {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+
+        .card-8 {
+            grid-column: span 1;
+            grid-row: span 2;
+            background-color: orange;
+        }
+
+        .card-9 {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+
+        .card-10 {
+            grid-column: span 3;
+            grid-row: span 2;
+            background-color: palevioletred;
+        }
+    </style>
+
+
+    <section>
+        <div class="grid-container">
+            <div class="grid-container__item card-1">1</div>
+
+            <div class="grid-container__item card-2">2</div>
+
+            <div class="grid-container__item card-3">3 Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis consequuntur qui doloribus eveniet vitae magni voluptas deleniti quibusdam, optio mollitia aliquam nostrum harum quam fugit minus! Explicabo labore dolorum at?</div>
+
+            <div class="grid-container__item card-4">4</div>
+
+            <div class="grid-container__item card-5">5</div>
+
+            <div class="grid-container__item card-6">6</div>
+
+            <div class="grid-container__item card-7">7</div>
+
+            <div class="grid-container__item card-8">8</div>
+
+            <div class="grid-container__item card-9">9</div>
+
+            <div class="grid-container__item card-10">10</div>
+
+        </div>
+    </section>
+
+    <footer
+        style="height: 200px; background-color: rgb(61, 39, 13); display: flex; justify-content: center; align-items: center;">
+        <h2>
+            Это низ сайта
+        </h2>
+    </footer>
+</body>
+
+</html>

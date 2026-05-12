@@ -1,0 +1,334 @@
+<!-- чтобы быстро добавить комментарий нужно нажать ctrl+/ -->
+<!-- Чтобы создать начальную страницу нужно нажать ! и потом кнопку Enter на клавиатуре -->
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- подключаем css к html -->
+    <title>Сочный код - Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header__inner">
+        <!--Этот загаловок пишется один раз-->
+        <!-- Заголовок может быть от h1 до h6-->
+        <img src="/img/logo.png" alt="">
+
+        <h1>Сочный код</h1>
+
+        <!-- Меню -->
+        <nav>
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <a href="/">Каталог</a>
+                    <ul class="sub-menu">
+                        <li>Холодные</li>
+                        <li>Новинки</li>
+                        <li>Популярные</li>
+                        <li>Фруктовые</li>
+                    </ul>
+                </li>
+
+                <li><a href="/">Контакты</a></li>
+                <li><a href="/">О нас</a></li>
+                <li><a href="/">Корзина</a></li>
+                <li><a href="/registation.html" target="_blank">Вход / Регистрация</a></li>
+                <li class="menu-list-hidden">=</li>
+            </ul>
+        </nav>
+        </div>
+
+    </header>
+
+
+
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Контент 1 -->
+        <section class="hero">
+            <img src="/img/lemonade2 1.jpg" alt="">
+            <div class="hero_description">
+                <p>Лимонад это круто</p>
+            </div>
+        </section>
+
+        
+        <!-- Контент 2 -->
+        <section>
+            <div class="lemonade"><img src="/img/lemonade-left.jpg" alt="">
+                <img src="/img/lemonade-right.jpg" alt="">
+            </div>
+        </section>
+
+        <!-- Контент 3 -->
+        <!-- Контент 4 -->
+        <section>
+            <div class="lemonade3"><img src="/img/lemonade3.jpg" alt="">
+                <div class="lemonade3-text">
+                    
+                    <h2>Почему именно лимонад?</h2>
+                    
+                    <ol class="lemonade3-text__ol-top">
+                        <li>Заряд энергии и бодрости на весь день.</li>
+                        <li>Отличное настроение</li>
+                        <li>Лимонады созданы из натуральных продуктов</li>
+                    </ol>
+
+                    
+                    <p class="lemonade3-text__ol-center">Лимонад это здорово!</p><br>
+                    <p>Рецепт знакомого всем лимонада:</p>
+
+                    <ol class="lemonade3-text__ol-bottom">
+                        <li>Лимоны - 3 шт.</li>
+                        <li>Апельсины - 2 шт.</li>
+                        <li>Вода (для сиропа) - 200 мл.</li>
+                        <li>Сахар - 200 г.</li>
+                        <li>Вода питьевая (холодная) - 2 л.</li>
+                        <li>Мята свежая (по желанию) - по вкусу.</li>
+                    </ol>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Контент 5 -->
+        <section>
+            <div class="lemonade4"><img src="/img/lemonade4.jpg" alt="">
+                <div class="lemonade4-text">
+                    <p>Польза лимонада
+                        Лимонад освежает, утоляет жажду, насыщает организм полезными веществами. Напиток из натурального
+                        сиропа
+                        укрепляет иммунитет, помогает организму бороться с инфекциями и выводить токсины, поддерживать
+                        водный
+                        баланс, препятствует старению организма, снижает давление, повышает аппетит. Лимонад, содержащий
+                        консерванты, подсластители, ароматизаторы вместо натуральных ингредиентов может принести вред.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    <!-- Гриды -->
+        <section>
+            <div class="grid-container">
+                <!-- Карточка 1 -->
+                <div class="grid-container__item card-1">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 1.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+
+                </div>
+            </div>
+
+                <!-- карточка 2 -->
+                <div class="grid-container__item card-2">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 2.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+                    </div>
+
+                </div>
+
+                <!-- карточкам 3 -->
+                <div class="grid-container__item card-3">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 3.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+                    </div>
+
+                </div>
+
+                <!-- карточка 4 -->
+                <div class="grid-container__item card-4">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 4.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+
+                    </div>
+                </div>
+
+                <!-- карточка 5 -->
+                <div class="grid-container__item card-5">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 5.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+                    </div>
+
+                </div>
+
+                <!-- карточка 6 -->
+                <div class="grid-container__item card-6">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 6.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+                    </div>
+
+                </div>
+
+                <!-- карточка 7 -->
+                <div class="grid-container__item card-7">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 7.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+
+                    </div>
+                </div>
+
+                <!-- карточка 8 -->
+                <div class="grid-container__item card-8">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 8.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+                    </div>
+
+                </div>
+
+                <!-- карточка 9 -->
+                <div class="grid-container__item card-9">
+                    <div class="grid-container__item__inner">
+                        <div class="grid-container__item__top">
+                        <h3>Название</h3>
+                    </div>
+
+                    <div class="grid-container__item__center">
+                        <img src="/img/photo 9.jpg" alt="">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam enim suscipit veritatis dolore a culpa tenetur autem? Alias tenetur saepe repellat minus, ut eligendi, necessitatibus at quia velit explicabo atque!</p>
+                    </div>
+
+                    <div class="grid-container__item__bottom">
+                        <button class="btn">Подробнее</button>
+                    </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </section> 
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+    <!-- низ сайта/логической завершение контента -->
+    <footer>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem mollitia eum odio ducimus in facere enim libero vero iure quidem quae doloribus consequuntur ullam, maiores est nulla asperiores, commodi culpa?</p>
+    </footer>
+
+    <!-- Это блок в котром контент -->
+
+
+    <!-- </br>доп. отступ снизу -->
+    <!-- </hr> линия -->
+
+    <!-- Большая вложенность и доп. теги -->
+    <!-- mark выделеный текст -->
+    <!-- b жирный текст -->
+    <!-- del перечёркнутый текст -->
+    <!-- i курсивный текст (наклонённый) -->
+    <!-- u нижнее почёркивание -->
+
+    <!-- <script src="/js/my-array.js"></script> -->
+     <!-- <script src="/js/my-objects.js"></script> -->
+      <script src="/js/my-function.js"></script>
+    </body>
+
+</html>
